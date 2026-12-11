@@ -1,6 +1,6 @@
 == Příklady zpráv
 
-Vzorky jsou součástí balíčku specifikace `{schema-uri}.zip` (adresář `samples`).
+Vzorky jsou součástí balíčku specifikace `{spec-zip}` (adresář `samples`).
 
 V poloze uvozuje popis každou metodou komentář XML s jejím názvem: `<!-- OpenLR -->`, `<!-- ALERT-C -->`,
 `<!-- GN -->`, `<!-- gmlLineString -->` (průběh polohy),

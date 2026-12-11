@@ -1,6 +1,6 @@
 == Message examples
 
-The samples are part of the specification package `{schema-uri}.zip` (directory `samples`).
+The samples are part of the specification package `{spec-zip}` (directory `samples`).
 
 Within a location, the description by each method is preceded by an XML comment with its name: `<!-- OpenLR -->`,
 `<!-- ALERT-C -->`, `<!-- GN -->`,

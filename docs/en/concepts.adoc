@@ -185,6 +185,36 @@ Location groups are not used for bidirectionality. A pair of one-directional loc
 would require a different reference type (`loc:LocationGroupByReference`), would lose the link between the
 directions, and OpenLR and ALERT-C would express bidirectionality twice. Groups are reserved for areas.
 
+[[zpracovani]]
+=== Processing by the consumer
+
+* *Whole set:* the publication always contains all valid locations of the set; a location missing from a new
+  publication has ceased to exist. With a new release of the Global Network all locations get a new version, so
+  the consumer replaces the whole set (<<predef>>).
+* *References from other formats:* messages refer to a location, itinerary or group by identifier and version;
+  a reference to a version the consumer does not have means it is to load the current set.
+* *Itinerary and group:* the parts of an itinerary form a contiguous location in driving order (<<trasy>>), the
+  parts of a group are a set without order (<<skupiny>>); a reference applies to all parts.
+* *Direction:* FCD sections are unidirectional, other locations may apply to both directions (<<smer>>).
+* *Referencing methods:* all methods describe the same section; the consumer uses the one it supports
+  (<<polohy>>).
+include::{kitdir}/shared/en/zpracovani.adoc[]
+
+[[validace]]
+=== Validation
+
+include::{kitdir}/shared/en/validace.adoc[]
+* uniqueness of the `@id` of locations, itineraries, groups and their parts in the whole publication; the same part
+  is not repeated (<<predef>>),
+* `@version` in the form `YYMM01` according to the Global Network release from which the location is derived
+  (`linearElementReferenceModelVersion` 25.12 → `251201`); all locations of the set in the same network version,
+* `location` always `loc:SingleRoadLinearLocation` with at least one referencing method; the location course if the
+  location contains Global Network sections (<<polohy>>),
+* an itinerary and a group have at least two parts and no name; the parts of an itinerary follow each other and
+  have the same directionality (<<trasy>>, <<skupiny>>),
+* the FCD section identifier in the form `TS<from>T<to>` with ALERT-C location codes padded with zeros to five
+  digits.
+
 [[polohy]]
 == Location referencing
 

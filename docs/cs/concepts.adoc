@@ -176,6 +176,33 @@ Skupina poloh se pro obousměrnost nepoužívá. Dvojice jednosměrných poloh s
 vyžadovala odkaz jiného typu (`loc:LocationGroupByReference`), ztratila by vazbu mezi směry a metody
 OpenLR a ALERT-C by obousměrnost vyjadřovaly dvakrát. Skupina je vyhrazena pro oblasti.
 
+[[zpracovani]]
+=== Zpracování u odběratele
+
+* *Celá sada:* publikace obsahuje vždy všechny platné polohy sady; poloha, která v nové publikaci chybí,
+  zanikla. S novým vydáním sítě Global Network dostanou novou verzi všechny polohy, odběratel proto nahradí
+  celou sadu (<<predef>>).
+* *Odkazy z jiných formátů:* zprávy odkazují na polohu, trasu nebo skupinu identifikátorem a verzí; odkaz na
+  verzi, kterou odběratel nemá, znamená, že má načíst aktuální sadu.
+* *Trasa a skupina:* části trasy tvoří souvislou polohu v pořadí jízdy (<<trasy>>), části skupiny jsou množina
+  bez pořadí (<<skupiny>>); odkaz se týká všech částí.
+* *Směr:* úseky FCD jsou jednosměrné, ostatní polohy mohou platit pro oba směry (<<smer>>).
+* *Metody popisu:* všechny metody popisují tentýž úsek; odběratel použije tu, kterou umí (<<polohy>>).
+include::{kitdir}/shared/cs/zpracovani.adoc[]
+
+[[validace]]
+=== Validace
+
+include::{kitdir}/shared/cs/validace.adoc[]
+* jedinečnost `@id` poloh, tras, skupin a jejich částí v celé publikaci; tatáž část se neopakuje (<<predef>>),
+* `@version` ve tvaru `RRMM01` podle vydání sítě Global Network, ze kterého je poloha odvozena
+  (`linearElementReferenceModelVersion` 25.12 → `251201`); všechny polohy sady ve stejné verzi sítě,
+* `location` vždy `loc:SingleRoadLinearLocation` s alespoň jednou metodou popisu; průběh polohy, obsahuje-li
+  poloha úseky Global Network (<<polohy>>),
+* trasa i skupina mají nejméně dvě části a nemají název; části trasy navazují a mají shodnou směrovost
+  (<<trasy>>, <<skupiny>>),
+* identifikátor úseku FCD ve tvaru `TS<od>T<do>` s kódy lokací ALERT-C doplněnými nulami na pět číslic.
+
 [[polohy]]
 == Popisování poloh
 
