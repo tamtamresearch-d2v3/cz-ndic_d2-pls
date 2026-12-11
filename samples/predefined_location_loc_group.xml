@@ -14,8 +14,8 @@
   </loc:headerInformation>
   <!-- tag::loc-group[] -->
   <!-- tag::group-head[] -->
-  <loc:predefinedLocationReference id="de08487e-e29a-5a4e-9def-7e7229fb2dd0" version="260601" xsi:type="loc:PredefinedLocationGroup">
-    <loc:predefinedLocation id="d638c061-1177-4944-bb50-d06c9fbe795e" version="260601">
+  <loc:predefinedLocationReference id="de08487e-e29a-5a4e-9def-7e7229fb2dd0" version="251201" xsi:type="loc:PredefinedLocationGroup">
+    <loc:predefinedLocation id="d638c061-1177-4944-bb50-d06c9fbe795e" version="251201">
       <loc:predefinedLocationName>
         <com:values>
           <com:value lang="cs">I/34 Stráž nad Nežárkou</com:value>
@@ -131,7 +131,7 @@
         </loc:linearWithinLinearElement>
       </loc:location>
     </loc:predefinedLocation>
-    <loc:predefinedLocation id="e993ccba-e8c1-4559-a0f9-cc9eee00b4f5" version="260601">
+    <loc:predefinedLocation id="e993ccba-e8c1-4559-a0f9-cc9eee00b4f5" version="251201">
       <loc:predefinedLocationName>
         <com:values>
           <com:value lang="cs">I/34 Stráž nad Nežárkou</com:value>

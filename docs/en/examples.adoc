@@ -82,3 +82,23 @@ Stráž nad Nežárkou; each section is a nested `predefinedLocation` with its o
 ----
 include::{samplesdir}/predefined_location_loc_group.xml[tags=**]
 ----
+
+=== predefined_location_itinerary.xml – itinerary
+
+A predefined itinerary (`loc:PredefinedItinerary`) with the identifier `35deca38-5454-568e-8b0f-1780df385f6f`
+in version 260601, consisting of two parts (<<trasy>>).
+
+[source,xml]
+----
+include::{samplesdir}/predefined_location_itinerary.xml[tags=**]
+----
+
+Parts of the itinerary::
+Two nested `predefinedLocation` locations (`540f31f5-c44b-519c-a4fb-d5ab9dc1118c`
+and `9364e7ee-ed8d-5dc6-af79-f164f9267957`), both in version 260601 and in driving order. Each is of type
+`loc:SingleRoadLinearLocation` and has its own `coordinatesForDisplay` and `gmlLineString` course.
+
+Description by the Global Network::
+Each part is described by four Global Network sections, version 26.06, serving both directions
+(`directionRelativeOnLinearSection` = `both`). The first part starts on section 3189908 at 21.69{nbsp}%,
+the second ends on section 3189904 at 95.51{nbsp}%; the other sections are complete.

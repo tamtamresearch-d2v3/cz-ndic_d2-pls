@@ -74,3 +74,23 @@ nad Nežárkou; každý úsek je vnořená poloha `predefinedLocation` s vlastn�
 ----
 include::{samplesdir}/predefined_location_loc_group.xml[tags=**]
 ----
+
+=== predefined_location_itinerary.xml – trasa
+
+Předdefinovaná trasa (`loc:PredefinedItinerary`) s identifikátorem `35deca38-5454-568e-8b0f-1780df385f6f`
+ve verzi 260601, složená ze dvou částí (<<trasy>>).
+
+[source,xml]
+----
+include::{samplesdir}/predefined_location_itinerary.xml[tags=**]
+----
+
+Části trasy::
+Dvě vnořené polohy `predefinedLocation` (`540f31f5-c44b-519c-a4fb-d5ab9dc1118c`
+a `9364e7ee-ed8d-5dc6-af79-f164f9267957`), obě ve verzi 260601 a v pořadí jízdy. Každá je typu
+`loc:SingleRoadLinearLocation` a má vlastní `coordinatesForDisplay` a průběh `gmlLineString`.
+
+Popis pomocí sítě Global Network::
+Každou část popisují čtyři úseky Global Network verze 26.06 sloužící oběma směrům
+(`directionRelativeOnLinearSection` = `both`). První část začíná na úseku 3189908 na 21,69{nbsp}%,
+druhá končí na úseku 3189904 na 95,51{nbsp}%; ostatní úseky jsou celé.

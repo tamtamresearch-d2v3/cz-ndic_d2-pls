@@ -13,7 +13,7 @@
     <com:informationStatus>real</com:informationStatus>
   </loc:headerInformation>
   <!-- tag::weather-1[] -->
-  <loc:predefinedLocationReference id="b3dad39d-d570-4e32-ae47-8f97908f5277" version="260601" xsi:type="loc:PredefinedLocation">
+  <loc:predefinedLocationReference id="b3dad39d-d570-4e32-ae47-8f97908f5277" version="251201" xsi:type="loc:PredefinedLocation">
     <loc:predefinedLocationName>
       <com:values>
         <com:value lang="cs">7 83.427</com:value>
@@ -116,7 +116,7 @@
   </loc:predefinedLocationReference>
   <!-- end::weather-1[] -->
   <!-- tag::weather-2[] -->
-  <loc:predefinedLocationReference id="88410412-1bf1-4ace-8e84-66cb60d127db" version="260601" xsi:type="loc:PredefinedLocation">
+  <loc:predefinedLocationReference id="88410412-1bf1-4ace-8e84-66cb60d127db" version="251201" xsi:type="loc:PredefinedLocation">
     <loc:predefinedLocationName>
       <com:values>
         <com:value lang="cs">Cínovec 2</com:value>
@@ -223,7 +223,7 @@
   </loc:predefinedLocationReference>
   <!-- end::weather-2[] -->
   <!-- tag::weather-3[] -->
-  <loc:predefinedLocationReference id="6daa26b4-e176-46be-bbb0-26fddb4af609" version="260601" xsi:type="loc:PredefinedLocation">
+  <loc:predefinedLocationReference id="6daa26b4-e176-46be-bbb0-26fddb4af609" version="251201" xsi:type="loc:PredefinedLocation">
     <loc:predefinedLocationName>
       <com:values>
         <com:value lang="cs">II/358 Zhoř</com:value>
